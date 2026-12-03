@@ -262,29 +262,6 @@ Os parâmetros do modelo foram ajustados a partir de uma seleção inicial de es
 
 Na seleção inicial informada pelo grupo foram considerados estudos de Wypij et al. (2021), Wang et al. (2022), Loo et al. (2018), Al-Audah et al. (2026) e Marcato et al. (2013). A mediana de CIM/MIC observada nesse conjunto foi usada como referência para o parâmetro `IC50` desta versão. Como CIM/MIC e IC50 não são a mesma medida, essa escolha deve ser entendida como uma aproximação do modelo e permanece sujeita a refinamento.
 
-### Comparação externa exploratória
-
-Além dos estudos usados na etapa inicial de calibração, o grupo relata ter realizado uma comparação com três publicações que não faziam parte daquele conjunto:
-
-| Estudo | Condição informada | Resultado do simulador registrado pelo grupo |
-|---|---|---|
-| Sondi & Salopek-Sondi (2004) | 10 µg/mL; pico 415 nm; FWHM 45 nm; 18 h | Efeito bacteriostático/inibitório; sobrevivência de 3,01% |
-| Raza et al. (2016) | 8 µg/mL; pico 420 nm; FWHM 45 nm; 18 h | Efeito bacteriostático/inibitório; sobrevivência de 25,76% |
-| Radzig et al. (2013) | 20 µg/mL; pico 418 nm; FWHM 45 nm; 18 h | Efeito bactericida elevado; sobrevivência de 0,01% |
-
-Nos três casos, o grupo registrou concordância qualitativa entre o diagnóstico do simulador e a tendência descrita nos artigos. Esse teste é **exploratório e pequeno**: 3 comparações não demonstram, por si só, capacidade de generalização nem substituem uma validação estatística com um conjunto maior de dados independentes.
-
-### Cuidados na comparação dos artigos
-
-- Não tratar resultados de linhagens, meios de cultura e protocolos diferentes como se viessem de um mesmo experimento.
-- Registrar as unidades exatamente como aparecem no artigo.
-- Não preencher informações ausentes com valores de outras publicações.
-- Distinguir resultados de microdiluição em meio líquido de resultados de difusão em ágar; diâmetro de halo não é diretamente comparável à população em `CFU/mL`.
-- Registrar quando os dados foram extraídos de tabelas, gráficos ou texto.
-- Manter separados os artigos usados para ajustar parâmetros e os artigos reservados para comparação externa.
-
----
-
 ## 🧭 Evolução das versões
 
 | Versão | Principais mudanças |
